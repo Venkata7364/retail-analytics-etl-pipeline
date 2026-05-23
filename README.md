@@ -77,7 +77,7 @@ Power BI / Tableau
 
 ## Prerequisites
 
-- Python 3.11
+- Python 3.10
 - Docker Desktop
 - AWS account with an S3 bucket and IAM credentials
 - Snowflake account, database, warehouse, schema, and stage
@@ -92,6 +92,15 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 ```
+
+The dependency pins intentionally use versions that were available by January 2023:
+
+- Apache Airflow `2.5.1`
+- pandas `1.5.3`
+- boto3 `1.26.50`
+- Snowflake Connector for Python `3.0.0`
+- python-dotenv `0.21.1`
+- pytest `7.2.1`
 
 Create your environment file:
 

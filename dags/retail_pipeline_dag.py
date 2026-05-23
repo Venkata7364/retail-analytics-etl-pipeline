@@ -12,7 +12,7 @@ from scripts.transform import run_snowflake_transformations
 @dag(
     dag_id="retail_analytics_etl_pipeline",
     description="Daily retail ETL pipeline from local/API-style sources to S3, Snowflake, and analytics tables.",
-    schedule="@daily",
+    schedule_interval="@daily",
     start_date=pendulum.datetime(2024, 1, 1, tz="UTC"),
     catchup=False,
     default_args={"owner": "data-engineering", "retries": 2},
