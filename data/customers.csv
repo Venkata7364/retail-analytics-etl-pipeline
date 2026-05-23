@@ -1,0 +1,7 @@
+customer_id,customer_name,email,region,signup_date
+C001,Ava Patel,ava.patel@example.com,Northeast,2025-11-15
+C002,Liam Chen,liam.chen@example.com,West,2025-12-02
+C003,Sofia Garcia,sofia.garcia@example.com,South,2026-01-22
+C004,Noah Johnson,noah.johnson@example.com,Midwest,2026-02-10
+C005,Mia Williams,mia.williams@example.com,West,2026-03-18
+C006,Ethan Brown,ethan.brown@example.com,South,2026-04-05

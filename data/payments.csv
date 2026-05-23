@@ -1,0 +1,9 @@
+payment_id,order_id,payment_method,payment_status,payment_date
+PAY9001,O1001,Credit Card,Completed,2026-05-01
+PAY9002,O1002,PayPal,Completed,2026-05-01
+PAY9003,O1003,Debit Card,Completed,2026-05-02
+PAY9004,O1004,Credit Card,Completed,2026-05-03
+PAY9005,O1005,Gift Card,Completed,2026-05-03
+PAY9006,O1006,Credit Card,Completed,2026-05-04
+PAY9007,O1007,Debit Card,Completed,2026-05-04
+PAY9008,O1008,PayPal,Completed,2026-05-05

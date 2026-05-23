@@ -1,0 +1,17 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+logs/
+plugins/
+airflow.db
+airflow.cfg
+webserver_config.py
+*.log
+.DS_Store
+data/processed/
+data/raw_exports/

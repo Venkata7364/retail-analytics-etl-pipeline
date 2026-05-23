@@ -1,0 +1,37 @@
+[
+  {
+    "product_id": "P001",
+    "product_name": "Laptop Pro 14",
+    "category": "Electronics",
+    "brand": "Northstar",
+    "cost": 620.00
+  },
+  {
+    "product_id": "P002",
+    "product_name": "Noise Canceling Headphones",
+    "category": "Electronics",
+    "brand": "Auralux",
+    "cost": 72.50
+  },
+  {
+    "product_id": "P003",
+    "product_name": "Stainless Water Bottle",
+    "category": "Home",
+    "brand": "Evertrail",
+    "cost": 9.80
+  },
+  {
+    "product_id": "P004",
+    "product_name": "Office Chair",
+    "category": "Furniture",
+    "brand": "ErgoWorks",
+    "cost": 210.00
+  },
+  {
+    "product_id": "P005",
+    "product_name": "Running Shoes",
+    "category": "Apparel",
+    "brand": "StrideLab",
+    "cost": 31.25
+  }
+]
